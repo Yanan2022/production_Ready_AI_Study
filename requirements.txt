@@ -1,0 +1,7 @@
+fastapi>=0.168,<1
+uvicorn[standard]>=0.58,<1
+mistralai>=3.14,<4
+openai>=3.75,<4
+python-dotenv>=1.2,<2
+httpx>=0.29,<1
+pytest>=9.2,<10
